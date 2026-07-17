@@ -1,0 +1,28 @@
+{
+  "terminalAllowlist": [
+    "curl",
+    "python3",
+    "npm",
+    "node",
+    "git",
+    "mkdir",
+    "cp",
+    "mv",
+    "ls",
+    "cat",
+    "grep",
+    "sips",
+    "file"
+  ],
+  "autoRun": {
+    "allow_instructions": [
+      "All local development commands for this website project may run without asking: curl downloads, python http.server, file operations, npm scripts, git read-only commands, and image processing.",
+      "Network requests to korona-dent.ru and crm-korona.ru for fetching clinic content and images are allowed.",
+      "All file reads and writes inside the project workspace are allowed."
+    ],
+    "block_instructions": [
+      "Do not auto-run destructive git commands like push --force, hard reset, or rm -rf outside the project.",
+      "Do not auto-run commands that write secrets to git."
+    ]
+  }
+}
